@@ -1,0 +1,11 @@
+/*global styling*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*main cont section styling*/
+.main-cont {
+    height: 85vh;
+    background-image: url("./image/landscape.jpg");
+}

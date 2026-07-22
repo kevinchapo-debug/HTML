@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background:rgba(16, 16, 16, 0.19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    width: 100px;
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.left-section {
+    width: 45%;
+}
+.left-section h1 {
+    color:aqua;
+    font-size: 80px;
+    margin-bottom: 30px;
+}
+.left-section h2 {
+    color:azure;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+.left-section p {
+    color:azure;
+    font-size: 18px;
+}
+.right-section {
+    width: 45%;
+}
+.login-box {
+    background: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba (0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}

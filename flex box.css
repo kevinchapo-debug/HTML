@@ -1,0 +1,31 @@
+/*GLOBAL STYLING*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*main cont styling*/
+#grand_box{
+    min-height: 85vh;
+    background-image: url(image/allan.jpg);
+    display: flex;
+
+}
+.p_box{
+    width: 60%;
+    min-height: 85vh;
+    background-color: rgba(20, 103, 175, 0.425);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    transform: translate(-50%, -50%);
+    font-style: oblique;
+    padding: 40px;
+}
+.p_box h1{
+    width: 100px;
+    height: 70px;
+    background-color: black;
+}

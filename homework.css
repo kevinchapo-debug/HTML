@@ -1,0 +1,39 @@
+/*global styling*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*main cont section styling*/
+.main-cont{
+    min-height: 85vh;
+    background-image: url("./image/blurscape.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+.cont{
+    width: 45%;
+    background-color: rgba(0, 0, 0, 0.673);
+    color: cornsilk;
+    height: 250px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-style: italic;
+    text-align: center;
+    padding: 40px;
+}
+h1{
+font-style: bold;
+font-size: xx-large;
+}
+h2{
+    margin-top: 10%;
+}
+button{
+    margin-top: 10%;
+    margin-left: -80%;
+}
